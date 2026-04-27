@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode user state
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+
+# Local app/session data
+.local/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.cer
+*.mobileprovision
+
+# Local tool configuration
+.codex/
+
+# Build/distribution output
+dist/
+build/
+*.app
+*.dSYM/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
